@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1772609617 source:d:\documents\os_prisha\fcfs.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1772609617 source:d:\documents\os_coursework_\fcfs.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
